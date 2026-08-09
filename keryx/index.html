@@ -1,0 +1,231 @@
+<!doctype html>
+<!--
+  Message — 지원 페이지 (suhyunji.com/keryx)
+  미감의 위촉(ἀνάθεσις): 얀 치홀트 Penguin Composition Rules(본문 폭·위계는
+  무게와 간격으로·장식 0) · 한국 달항아리(비움이 충만 — 흰 종이·먹·여백) ·
+  Vignelli NPS Unigrid(상단 밴드 하나가 정체성을 지고 나머지는 명료).
+  색은 이 앱 아이콘의 Display P3 좌표에서 유도 — 밴드 P3 0.2314 0.5251 0.9678.
+  링크는 가독 유도 변형(WCAG 대비 라이트 5.72:1 · 다크 8.04:1 실측).
+-->
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Message — 단체문자 준법 발송. 소상공인을 위한 문자 준법 도우미의 지원 페이지입니다."
+    />
+    <title>Message — 단체문자 준법 발송 · 지원</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20100%20100'%3E%3Crect%20width='100'%20height='100'%20rx='22'%20fill='%230088ff'/%3E%3Cpath%20d='M50%2027c-14.9%200-27%209.9-27%2022.1%200%207.1%204.1%2013.4%2010.4%2017.4-.5%203.5-2.3%206.7-5.3%209.3%204.7-.5%209-2.2%2012.4-4.8%203%20.8%206.2%201.2%209.5%201.2%2014.9%200%2027-9.9%2027-22.1S64.9%2027%2050%2027z'%20fill='%23fff'/%3E%3C/svg%3E"
+    />
+    <style>
+      :root {
+        color-scheme: light dark;
+        --band: #0088ff;
+        --band: color(display-p3 0.2314 0.5251 0.9678);
+        --ink: #1d1d1f;
+        --ink-soft: #6e6e73;
+        --paper: #ffffff;
+        --link: #1e63c8;
+        --link: color(display-p3 0.1991 0.3827 0.7581);
+        --hairline: rgba(0, 0, 0, 0.12);
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --band: #1e6ef4;
+          --band: color(display-p3 0.2162 0.4251 0.9238);
+          --ink: #f5f5f7;
+          --ink-soft: #98989d;
+          --paper: #1c1c1e;
+          --link: #82b4ff;
+          --link: color(display-p3 0.5513 0.7005 0.9765);
+          --hairline: rgba(255, 255, 255, 0.16);
+        }
+      }
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        font-family:
+          -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", Pretendard,
+          "Noto Sans KR", "Malgun Gothic", system-ui, sans-serif;
+        background: var(--paper);
+        color: var(--ink);
+        font-size: 17px;
+        line-height: 1.7;
+        -webkit-font-smoothing: antialiased;
+        word-break: keep-all;
+      }
+      header {
+        background: var(--band);
+        color: #fff;
+        padding: clamp(2.25rem, 7vw, 3.5rem) clamp(1.25rem, 6vw, 2rem);
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      .shell {
+        max-width: 41rem;
+        margin: 0 auto;
+      }
+      header h1 {
+        font-size: clamp(1.75rem, 5.5vw, 2.125rem);
+        font-weight: 700;
+        line-height: 1.25;
+        letter-spacing: -0.015em;
+      }
+      header p {
+        margin-top: 0.5rem;
+        font-size: 1.0625rem;
+        font-weight: 500;
+        opacity: 0.94;
+      }
+      main {
+        padding: clamp(2rem, 6vw, 3.25rem) clamp(1.25rem, 6vw, 2rem) 0;
+      }
+      section + section {
+        margin-top: clamp(2.5rem, 7vw, 3.5rem);
+      }
+      h2 {
+        font-size: 1.4375rem;
+        font-weight: 700;
+        line-height: 1.35;
+        letter-spacing: -0.01em;
+        margin-bottom: 0.875rem;
+      }
+      h3 {
+        font-size: 1.0625rem;
+        font-weight: 700;
+        margin-bottom: 0.375rem;
+      }
+      .qa + .qa {
+        margin-top: 1.75rem;
+      }
+      p + p {
+        margin-top: 0.875rem;
+      }
+      a {
+        color: var(--link);
+        text-underline-offset: 0.2em;
+      }
+      address {
+        font-style: normal;
+      }
+      .contact {
+        margin-top: 1rem;
+        padding: 1.25rem 1.375rem;
+        border: 1px solid var(--hairline);
+        border-radius: 12px;
+      }
+      .contact strong {
+        display: block;
+        margin-bottom: 0.25rem;
+      }
+      footer {
+        margin-top: clamp(3rem, 8vw, 4.5rem);
+        padding: 1.75rem clamp(1.25rem, 6vw, 2rem) 2.5rem;
+        border-top: 1px solid var(--hairline);
+        color: var(--ink-soft);
+        font-size: 0.9375rem;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="shell">
+        <h1>Message — 단체문자 준법 발송</h1>
+        <p>소상공인을 위한 문자 준법 도우미 · 지원</p>
+      </div>
+    </header>
+
+    <main>
+      <div class="shell">
+        <section>
+          <h2>이 앱은 무엇인가요</h2>
+          <p>
+            소상공인을 위한 단체 문자 준법 발송 도우미입니다. 가게 상호와
+            무료수신거부 번호를 한 번 입력하면, 광고 문자를 보낼 때마다 법이
+            요구하는 표기를 자동으로 붙이고, 보내면 안 되는 시간과 보내면 안
+            되는 사람을 발송 전에 걸러냅니다. iOS와 macOS에서 쓸 수 있습니다.
+          </p>
+        </section>
+
+        <section>
+          <h2>자주 묻는 질문</h2>
+
+          <div class="qa">
+            <h3>문자를 대신 보내주나요?</h3>
+            <p>
+              아니요. 이 앱은 문자를 대신 보내주는 서비스가 아닙니다. 서버도,
+              발송 대행도 없습니다. 발송 버튼을 누르면 시스템 메시지 화면이 한
+              사람씩 차례로 열리고, 보내기는 언제나 사용자가 직접 누릅니다.
+              그래서 문자는 내 번호로, 내 요금제로 나가며, 수신자의 답장도
+              평소처럼 내 메시지 앱으로 돌아옵니다.
+            </p>
+          </div>
+
+          <div class="qa">
+            <h3>고객 명단은 어디에 저장되나요?</h3>
+            <p>
+              전부 내 기기 안에만 저장됩니다. 서버 전송 없음, 추적 없음, 광고
+              없음, 회원가입 없음. 자세한 내용은
+              <a href="/keryx/privacy">개인정보 처리방침</a>에 있습니다.
+            </p>
+          </div>
+
+          <div class="qa">
+            <h3>(광고) 표기는 어떻게 붙나요?</h3>
+            <p>
+              발송을 광고성으로 표시하면 정보통신망법 제50조가 요구하는 "(광고)"
+              표기와 상호, 무료수신거부 번호가 본문에 자동으로 붙습니다. 붙은
+              모습 그대로 미리 보고 발송합니다.
+            </p>
+          </div>
+
+          <div class="qa">
+            <h3>밤에는 왜 발송이 보류되나요?</h3>
+            <p>
+              한국법이 금지하는 야간 시간대(21:00~08:00)에는 광고 문자 발송이
+              자동으로 보류됩니다. 외국 번호가 섞여 있으면 그 나라(미국
+              연방·주법)의 발송 허용 시간을 수신자 현지 시각으로 재서 지킵니다.
+            </p>
+          </div>
+
+          <div class="qa">
+            <h3>수신거부는 어떻게 관리하나요?</h3>
+            <p>
+              "그만 보내주세요" 회신을 받았거나 전화로 거부 의사를 들었다면
+              명단에 올려 두세요. 새 발송을 만들 때 자동으로 제외되고, 발송
+              도중에도 다시 확인됩니다. 언제 어떤 경로로 거부했는지, 어떤
+              발송에서 걸러졌는지가 기록으로 남고, CSV로 내보내 보관할 수
+              있습니다.
+            </p>
+          </div>
+        </section>
+
+        <section>
+          <h2>문의</h2>
+          <p>
+            쓰시다 막히는 곳, 오류 제보, 개선 의견 — 무엇이든 보내 주세요.
+            확인하는 대로 회신드립니다.
+          </p>
+          <address class="contact">
+            <strong>이메일</strong>
+            <a href="mailto:suhyun.ji+keryx@suhyunji.com"
+              >suhyun.ji+keryx@suhyunji.com</a
+            >
+          </address>
+        </section>
+      </div>
+    </main>
+
+    <footer>
+      <div class="shell">
+        <p>© 2026 지수현 · <a href="/keryx/privacy">개인정보 처리방침</a></p>
+      </div>
+    </footer>
+  </body>
+</html>

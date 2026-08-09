@@ -1,0 +1,281 @@
+<!doctype html>
+<!--
+  Message — 개인정보 처리방침 (suhyunji.com/keryx/privacy)
+  정본은 리포지토리 docs/PRIVACY.md — 이 페이지는 그 원문의 무손실 이관이다.
+  미감의 위촉은 지원 페이지(../index.html)와 한 몸: 치홀트·달항아리·Unigrid.
+-->
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Message(단체문자 준법 발송) 앱의 개인정보 처리방침 — 개발자는 어떠한 개인정보도 수집하지 않습니다."
+    />
+    <title>Message 개인정보 처리방침</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20100%20100'%3E%3Crect%20width='100'%20height='100'%20rx='22'%20fill='%230088ff'/%3E%3Cpath%20d='M50%2027c-14.9%200-27%209.9-27%2022.1%200%207.1%204.1%2013.4%2010.4%2017.4-.5%203.5-2.3%206.7-5.3%209.3%204.7-.5%209-2.2%2012.4-4.8%203%20.8%206.2%201.2%209.5%201.2%2014.9%200%2027-9.9%2027-22.1S64.9%2027%2050%2027z'%20fill='%23fff'/%3E%3C/svg%3E"
+    />
+    <style>
+      :root {
+        color-scheme: light dark;
+        --band: #0088ff;
+        --band: color(display-p3 0.2314 0.5251 0.9678);
+        --ink: #1d1d1f;
+        --ink-soft: #6e6e73;
+        --paper: #ffffff;
+        --link: #1e63c8;
+        --link: color(display-p3 0.1991 0.3827 0.7581);
+        --hairline: rgba(0, 0, 0, 0.12);
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --band: #1e6ef4;
+          --band: color(display-p3 0.2162 0.4251 0.9238);
+          --ink: #f5f5f7;
+          --ink-soft: #98989d;
+          --paper: #1c1c1e;
+          --link: #82b4ff;
+          --link: color(display-p3 0.5513 0.7005 0.9765);
+          --hairline: rgba(255, 255, 255, 0.16);
+        }
+      }
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        font-family:
+          -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", Pretendard,
+          "Noto Sans KR", "Malgun Gothic", system-ui, sans-serif;
+        background: var(--paper);
+        color: var(--ink);
+        font-size: 17px;
+        line-height: 1.7;
+        -webkit-font-smoothing: antialiased;
+        word-break: keep-all;
+      }
+      header {
+        background: var(--band);
+        color: #fff;
+        padding: clamp(2.25rem, 7vw, 3.5rem) clamp(1.25rem, 6vw, 2rem);
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      .shell {
+        max-width: 41rem;
+        margin: 0 auto;
+      }
+      header h1 {
+        font-size: clamp(1.75rem, 5.5vw, 2.125rem);
+        font-weight: 700;
+        line-height: 1.25;
+        letter-spacing: -0.015em;
+      }
+      header p {
+        margin-top: 0.5rem;
+        font-size: 1.0625rem;
+        font-weight: 500;
+        opacity: 0.94;
+      }
+      main {
+        padding: clamp(2rem, 6vw, 3.25rem) clamp(1.25rem, 6vw, 2rem) 0;
+      }
+      .preamble {
+        color: var(--ink-soft);
+      }
+      section {
+        margin-top: clamp(2.5rem, 7vw, 3.5rem);
+      }
+      h2 {
+        font-size: 1.4375rem;
+        font-weight: 700;
+        line-height: 1.35;
+        letter-spacing: -0.01em;
+        margin-bottom: 0.875rem;
+      }
+      p + p {
+        margin-top: 0.875rem;
+      }
+      ul {
+        padding-left: 1.25rem;
+        margin-top: 0.875rem;
+      }
+      li + li {
+        margin-top: 0.5rem;
+      }
+      a {
+        color: var(--link);
+        text-underline-offset: 0.2em;
+      }
+      address {
+        font-style: normal;
+      }
+      footer {
+        margin-top: clamp(3rem, 8vw, 4.5rem);
+        padding: 1.75rem clamp(1.25rem, 6vw, 2rem) 2.5rem;
+        border-top: 1px solid var(--hairline);
+        color: var(--ink-soft);
+        font-size: 0.9375rem;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="shell">
+        <h1>Message 개인정보 처리방침</h1>
+        <p>시행일: 2026년 8월 9일</p>
+      </div>
+    </header>
+
+    <main>
+      <div class="shell">
+        <p class="preamble" style="margin-top: 0">
+          Message(이하 "이 앱")는 개발자 지수현이 만든 iOS·macOS 앱입니다. 이
+          방침은 이 앱이 개인정보를 어떻게 다루는지를 「개인정보 보호법」
+          제30조의 취지에 따라 밝힙니다.
+        </p>
+
+        <section>
+          <h2>1. 요약 — 개발자는 아무것도 수집하지 않습니다</h2>
+          <ul>
+            <li>이 앱에는 서버가 없습니다. 회원가입·로그인이 없습니다.</li>
+            <li>
+              이 앱은 이용자의 어떠한 개인정보도 수집·저장·전송받지 않습니다.
+            </li>
+            <li>
+              앱 사용 기록·통계·광고 식별자 등 어떠한 정보도 개발자나 제3자에게
+              전송되지 않습니다. 추적(트래킹)이 없습니다.
+            </li>
+            <li>
+              Apple의 앱 개인정보 명세(Privacy Nutrition Label)상 "데이터가
+              수집되지 않음(Data Not Collected)"에 해당합니다.
+            </li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>2. 앱 안에 저장되는 정보 — 전부 이용자의 기기 안에만</h2>
+          <p>
+            이용자가 앱을 쓰면서 직접 입력하거나 가져오는 다음 정보는
+            <strong>이용자 기기의 앱 저장 공간에만</strong> 저장되며, 기기
+            밖으로 전송되지 않습니다.
+          </p>
+          <ul>
+            <li>
+              발송 대상의 이름·전화번호 (직접 입력, 붙여넣기, CSV 파일, 시스템
+              연락처 선택으로 이용자가 가져온 것)
+            </li>
+            <li>문자 본문·첨부(사진·파일)와 발송 진행 기록</li>
+            <li>
+              수신거부 명단(번호, 등록 시각, 등록 경로, 수신자의 회신 원문,
+              메모)
+            </li>
+            <li>발신자 표기 정보(상호, 무료수신거부 연락처)</li>
+          </ul>
+          <p>
+            이 정보들은 이용자가 앱 안에서 삭제하거나 앱을 삭제하면 기기에서
+            함께 삭제됩니다. 개발자는 이 정보에 접근할 수 없고, 백업·복구도
+            제공하지 않습니다(기기 백업은 iOS·macOS의 시스템 백업 설정을
+            따릅니다).
+          </p>
+        </section>
+
+        <section>
+          <h2>3. 시스템 기능의 사용 — 권한을 요청하지 않는 설계</h2>
+          <ul>
+            <li>
+              <strong>연락처</strong> — 앱은 연락처 접근 권한을 요청하지
+              않습니다. 시스템이 별도 프로세스로 띄우는 연락처 선택 화면(시스템
+              피커)에서 이용자가 고른 항목만 앱에 전달됩니다.
+            </li>
+            <li>
+              <strong>사진</strong> — 같은 방식의 시스템 사진 선택 화면만
+              사용하며, 사진 보관함 전체 접근 권한을 요청하지 않습니다.
+            </li>
+            <li>
+              <strong>문자 발송</strong> — 발송은 시스템 메시지 화면(iOS 메시지
+              앱)이 수행합니다. 보내기 버튼은 언제나 이용자가 직접 누르며,
+              문자는 이용자의 회선과 요금제로 발송됩니다. 발송 성공·실패의 최종
+              기록은 시스템 메시지 앱에 남습니다.
+            </li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>4. 제3자 제공·위탁·국외 이전 — 없음</h2>
+          <p>
+            개발자는 개인정보를 수집하지 않으므로 제3자 제공, 처리 위탁, 국외
+            이전이 일절 없습니다. 앱에 포함된 외부 구성요소는 전화번호 형식 검증
+            라이브러리(PhoneNumberKit) 하나이며, 기기 안에서만 동작하고 네트워크
+            통신을 하지 않습니다.
+          </p>
+        </section>
+
+        <section>
+          <h2>5. 이용자가 저장하는 고객 정보에 대한 안내</h2>
+          <p>
+            이용자가 영업 목적으로 고객의 연락처를 앱에 저장하고 광고성 문자를
+            보내는 경우, 그 정보의 관리 책임은 이용자에게 있습니다. 이 앱은
+            이용자가 「정보통신망 이용촉진 및 정보보호 등에 관한 법률」
+            제50조(영리목적 광고성 정보 전송의 제한)를 지키도록 다음을 돕습니다.
+          </p>
+          <ul>
+            <li>
+              광고성 문자에 "(광고)" 표기와 상호·무료수신거부 방법을 자동으로
+              붙입니다.
+            </li>
+            <li>
+              법정 금지 시간대(한국 기준 21:00~08:00)의 광고성 발송을
+              보류합니다.
+            </li>
+            <li>
+              수신거부 의사를 밝힌 번호를 명단으로 관리하여 발송에서 자동
+              제외하고, 그 기록을 남깁니다.
+            </li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>6. 정보주체의 권리</h2>
+          <p>
+            이 앱과 관련하여 개발자가 보유한 이용자의 개인정보는 없으므로,
+            개발자를 상대로 한 열람·정정·삭제·처리정지 요구의 대상 정보가
+            존재하지 않습니다. 앱 안에 저장된 정보의 열람·수정·삭제는 이용자가
+            앱에서 직접 수행합니다.
+          </p>
+        </section>
+
+        <section>
+          <h2>7. 문의처</h2>
+          <address>
+            <p>
+              개발자: 지수현<br />
+              이메일:
+              <a href="mailto:suhyun.ji+keryx@suhyunji.com"
+                >suhyun.ji+keryx@suhyunji.com</a
+              >
+            </p>
+          </address>
+        </section>
+
+        <section>
+          <h2>8. 방침의 변경</h2>
+          <p>
+            이 방침이 바뀌면 이 페이지에서 시행일과 함께 고지합니다. 앱의 구조가
+            "수집 없음"에서 달라지는 변경(예: 클라우드 동기화 추가)이 생기면, 그
+            기능의 도입 전에 방침을 먼저 갱신합니다.
+          </p>
+        </section>
+      </div>
+    </main>
+
+    <footer>
+      <div class="shell">
+        <p>© 2026 지수현 · <a href="/keryx/">지원 페이지</a></p>
+      </div>
+    </footer>
+  </body>
+</html>
