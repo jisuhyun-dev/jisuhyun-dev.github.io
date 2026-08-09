@@ -4,11 +4,16 @@ GitHub Pages 사용자 사이트 — `suhyunji.com`의 배포 몸.
 
 ## 경로
 
-| 경로              | 내용                                | 정본(SSoT)                              |
-| ----------------- | ----------------------------------- | --------------------------------------- |
-| `/`               | 루트 자리표시                       | 이 리포                                 |
-| `/keryx/`         | Message — 단체문자 준법 발송 · 지원 | `Keryx` 리포 `docs/site/keryx/`         |
-| `/keryx/privacy/` | 개인정보 처리방침                   | `Keryx` 리포 `docs/site/keryx/privacy/` |
+| 경로                   | 내용                                  | 정본(SSoT)                                   |
+| ---------------------- | ------------------------------------- | -------------------------------------------- |
+| `/`                    | 루트 자리표시                         | 이 리포                                      |
+| `/message/`            | Message — Compliant Bulk Texting (EN) | `Keryx` 리포 `docs/site/message/`            |
+| `/message/privacy/`    | Privacy Policy (EN)                   | `Keryx` 리포 `docs/site/message/privacy/`    |
+| `/message/ko/`         | Message — 단체문자 준법 발송 · 지원   | `Keryx` 리포 `docs/site/message/ko/`         |
+| `/message/ko/privacy/` | 개인정보 처리방침                     | `Keryx` 리포 `docs/site/message/ko/privacy/` |
+
+언어의 결: EN이 기본(x-default). 시스템 언어가 한국어면 첫 방문에 JS가
+`/message/ko/`로 안내하고, 수동 전환(localStorage `lang`)이 그것을 이긴다.
 
 ## 법
 

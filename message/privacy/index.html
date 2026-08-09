@@ -1,0 +1,344 @@
+<!doctype html>
+<!--
+  Message — Privacy Policy (suhyunji.com/message/privacy)
+  정본은 리포지토리 docs/PRIVACY.md — 이 페이지는 그 EN 절의 무손실 이관이다.
+  미감의 위촉은 지원 페이지(../index.html)와 한 몸: 치홀트·달항아리·Unigrid.
+-->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Privacy policy for Message (Compliant Bulk Texting) — the developer collects no personal data whatsoever."
+    />
+    <title>Message Privacy Policy</title>
+    <link
+      rel="alternate"
+      hreflang="en"
+      href="https://suhyunji.com/message/privacy/"
+    />
+    <link
+      rel="alternate"
+      hreflang="ko"
+      href="https://suhyunji.com/message/ko/privacy/"
+    />
+    <link
+      rel="alternate"
+      hreflang="x-default"
+      href="https://suhyunji.com/message/privacy/"
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20100%20100'%3E%3Crect%20width='100'%20height='100'%20rx='22'%20fill='%230088ff'/%3E%3Cpath%20d='M50%2027c-14.9%200-27%209.9-27%2022.1%200%207.1%204.1%2013.4%2010.4%2017.4-.5%203.5-2.3%206.7-5.3%209.3%204.7-.5%209-2.2%2012.4-4.8%203%20.8%206.2%201.2%209.5%201.2%2014.9%200%2027-9.9%2027-22.1S64.9%2027%2050%2027z'%20fill='%23fff'/%3E%3C/svg%3E"
+    />
+    <script>
+      (function () {
+        try {
+          if (localStorage.getItem("lang")) return;
+          if ((navigator.language || "").toLowerCase().indexOf("ko") === 0) {
+            location.replace("/message/ko/privacy/");
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <style>
+      :root {
+        color-scheme: light dark;
+        --band: #0088ff;
+        --band: color(display-p3 0.2314 0.5251 0.9678);
+        --ink: #1d1d1f;
+        --ink-soft: #6e6e73;
+        --paper: #ffffff;
+        --link: #1e63c8;
+        --link: color(display-p3 0.1991 0.3827 0.7581);
+        --hairline: rgba(0, 0, 0, 0.12);
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --band: #1e6ef4;
+          --band: color(display-p3 0.2162 0.4251 0.9238);
+          --ink: #f5f5f7;
+          --ink-soft: #98989d;
+          --paper: #1c1c1e;
+          --link: #82b4ff;
+          --link: color(display-p3 0.5513 0.7005 0.9765);
+          --hairline: rgba(255, 255, 255, 0.16);
+        }
+      }
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        font-family:
+          -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+        background: var(--paper);
+        color: var(--ink);
+        font-size: 17px;
+        line-height: 1.7;
+        -webkit-font-smoothing: antialiased;
+      }
+      header {
+        background: var(--band);
+        color: #fff;
+        padding: clamp(2.25rem, 7vw, 3.5rem) clamp(1.25rem, 6vw, 2rem);
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+        position: relative;
+      }
+      .shell {
+        max-width: 41rem;
+        margin: 0 auto;
+      }
+      .lang {
+        position: absolute;
+        top: 1rem;
+        right: clamp(1.25rem, 6vw, 2rem);
+        font-size: 0.875rem;
+      }
+      .lang a {
+        color: #fff;
+        opacity: 0.85;
+        text-decoration: none;
+      }
+      .lang a:hover {
+        opacity: 1;
+        text-decoration: underline;
+      }
+      header h1 {
+        font-size: clamp(1.75rem, 5.5vw, 2.125rem);
+        font-weight: 700;
+        line-height: 1.25;
+        letter-spacing: -0.015em;
+      }
+      header p {
+        margin-top: 0.5rem;
+        font-size: 1.0625rem;
+        font-weight: 500;
+        opacity: 0.94;
+      }
+      main {
+        padding: clamp(2rem, 6vw, 3.25rem) clamp(1.25rem, 6vw, 2rem) 0;
+      }
+      .preamble {
+        color: var(--ink-soft);
+      }
+      section {
+        margin-top: clamp(2.5rem, 7vw, 3.5rem);
+      }
+      h2 {
+        font-size: 1.4375rem;
+        font-weight: 700;
+        line-height: 1.35;
+        letter-spacing: -0.01em;
+        margin-bottom: 0.875rem;
+      }
+      p + p {
+        margin-top: 0.875rem;
+      }
+      ul {
+        padding-left: 1.25rem;
+        margin-top: 0.875rem;
+      }
+      li + li {
+        margin-top: 0.5rem;
+      }
+      a {
+        color: var(--link);
+        text-underline-offset: 0.2em;
+      }
+      address {
+        font-style: normal;
+      }
+      footer {
+        margin-top: clamp(3rem, 8vw, 4.5rem);
+        padding: 1.75rem clamp(1.25rem, 6vw, 2rem) 2.5rem;
+        border-top: 1px solid var(--hairline);
+        color: var(--ink-soft);
+        font-size: 0.9375rem;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <nav class="lang">
+        <a
+          href="/message/ko/privacy/"
+          hreflang="ko"
+          lang="ko"
+          onclick="
+            try {
+              localStorage.setItem('lang', 'ko');
+            } catch (e) {}
+          "
+          >한국어</a
+        >
+      </nav>
+      <div class="shell">
+        <h1>Message Privacy Policy</h1>
+        <p>Effective date: August 9, 2026</p>
+      </div>
+    </header>
+
+    <main>
+      <div class="shell">
+        <p class="preamble" style="margin-top: 0">
+          Message ("the app") is an iOS and macOS app made by developer Suhyun
+          Ji. This policy explains how the app handles personal data.
+        </p>
+
+        <section>
+          <h2>1. Summary — the developer collects nothing</h2>
+          <ul>
+            <li>The app has no server. There is no sign-up and no login.</li>
+            <li>
+              The app does not collect, store, or receive any personal data from
+              you.
+            </li>
+            <li>
+              No usage records, analytics, or advertising identifiers are sent
+              to the developer or to any third party. There is no tracking.
+            </li>
+            <li>
+              Under Apple's App Privacy details (Privacy Nutrition Label), this
+              app qualifies as "Data Not Collected."
+            </li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>2. Data stored in the app — on your device only</h2>
+          <p>
+            The following data that you enter or import while using the app is
+            stored <strong>only in the app's storage on your device</strong> and
+            never leaves it:
+          </p>
+          <ul>
+            <li>
+              Recipient names and phone numbers (whatever you bring in by typing
+              directly, pasting, importing a CSV file, or picking from the
+              system contacts picker)
+            </li>
+            <li>
+              Message text, attachments (photos and files), and sending history
+            </li>
+            <li>
+              The opt-out list (numbers, time of registration, how each opt-out
+              was received, the recipient's original reply, and notes)
+            </li>
+            <li>
+              Sender identification details (business name, free opt-out
+              contact)
+            </li>
+          </ul>
+          <p>
+            This data is deleted when you delete it inside the app or when you
+            delete the app itself. The developer cannot access it and provides
+            no backup or recovery (device backups follow your iOS and macOS
+            system backup settings).
+          </p>
+        </section>
+
+        <section>
+          <h2>3. System features — designed to request no permissions</h2>
+          <ul>
+            <li>
+              <strong>Contacts</strong> — the app never requests contacts
+              access. The system contacts picker runs in a separate system
+              process, and only the entries you choose are handed to the app.
+            </li>
+            <li>
+              <strong>Photos</strong> — the same applies: only the system photo
+              picker is used, and the app never requests access to your photo
+              library.
+            </li>
+            <li>
+              <strong>Sending texts</strong> — sending is performed by the
+              system message screen (the iOS Messages app). The send button is
+              always pressed by you, and texts go out on your own line and plan.
+              The final record of what was sent lives in the system Messages
+              app.
+            </li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>4. Third parties, processors, and transfers — none</h2>
+          <p>
+            Since the developer collects no personal data, there is no sharing
+            with third parties, no processing on the developer's behalf, and no
+            cross-border transfer. The only external component in the app is a
+            phone-number validation library (PhoneNumberKit), which runs
+            entirely on the device and makes no network connections.
+          </p>
+        </section>
+
+        <section>
+          <h2>5. About the customer data you store</h2>
+          <p>
+            When you store your customers' contact details in the app and send
+            them promotional texts, you are responsible for that data. The app
+            helps you meet your legal obligations — such as those under Korea's
+            Network Act (Article 50) and U.S. telemarketing rules — as follows:
+          </p>
+          <ul>
+            <li>
+              It automatically appends the required labeling, sender
+              identification, and free opt-out method to promotional texts.
+            </li>
+            <li>
+              It holds promotional sends during legally prohibited hours (for
+              example, 9 PM to 8 AM in Korea; U.S. federal and state quiet hours
+              in each recipient's local time).
+            </li>
+            <li>
+              It keeps opted-out numbers on a list, automatically excludes them
+              from sends, and records the screening.
+            </li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>6. Your rights</h2>
+          <p>
+            The developer holds no personal data about you, so there is nothing
+            for the developer to disclose, correct, delete, or restrict. Data
+            stored inside the app can be viewed, edited, and deleted by you
+            directly in the app.
+          </p>
+        </section>
+
+        <section>
+          <h2>7. Contact</h2>
+          <address>
+            <p>
+              Developer: Suhyun Ji<br />
+              Email:
+              <a href="mailto:suhyun.ji+message@suhyunji.com"
+                >suhyun.ji+message@suhyunji.com</a
+              >
+            </p>
+          </address>
+        </section>
+
+        <section>
+          <h2>8. Changes to this policy</h2>
+          <p>
+            If this policy changes, the change will be announced on this page
+            together with its effective date. If the app's design ever departs
+            from "no collection" (for example, by adding cloud sync), the policy
+            will be updated before that feature ships.
+          </p>
+        </section>
+      </div>
+    </main>
+
+    <footer>
+      <div class="shell">
+        <p>© 2026 Suhyun Ji · <a href="/message/">Support</a></p>
+      </div>
+    </footer>
+  </body>
+</html>

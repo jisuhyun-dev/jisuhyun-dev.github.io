@@ -1,0 +1,290 @@
+<!doctype html>
+<!--
+  Message — Support (suhyunji.com/message)
+  미감의 위촉(ἀνάθεσις): 얀 치홀트 Penguin Composition Rules(본문 폭·위계는
+  무게와 간격으로·장식 0) · 한국 달항아리(비움이 충만 — 흰 종이·먹·여백) ·
+  Vignelli NPS Unigrid(상단 밴드 하나가 정체성을 지고 나머지는 명료).
+  색은 이 앱 아이콘의 Display P3 좌표에서 유도 — 밴드 P3 0.2314 0.5251 0.9678.
+  링크는 가독 유도 변형(WCAG 대비 라이트 5.72:1 · 다크 8.04:1 실측).
+  언어: 영어가 기본(x-default). 시스템 언어가 한국어면 첫 방문에 /message/ko/로
+  안내하되, 수동 선택(localStorage lang)이 있으면 그것이 이긴다.
+-->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Message — Compliant Bulk Texting. Support page for the SMS compliance helper for small businesses."
+    />
+    <title>Message — Compliant Bulk Texting · Support</title>
+    <link rel="alternate" hreflang="en" href="https://suhyunji.com/message/" />
+    <link
+      rel="alternate"
+      hreflang="ko"
+      href="https://suhyunji.com/message/ko/"
+    />
+    <link
+      rel="alternate"
+      hreflang="x-default"
+      href="https://suhyunji.com/message/"
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20100%20100'%3E%3Crect%20width='100'%20height='100'%20rx='22'%20fill='%230088ff'/%3E%3Cpath%20d='M50%2027c-14.9%200-27%209.9-27%2022.1%200%207.1%204.1%2013.4%2010.4%2017.4-.5%203.5-2.3%206.7-5.3%209.3%204.7-.5%209-2.2%2012.4-4.8%203%20.8%206.2%201.2%209.5%201.2%2014.9%200%2027-9.9%2027-22.1S64.9%2027%2050%2027z'%20fill='%23fff'/%3E%3C/svg%3E"
+    />
+    <script>
+      // 시스템 언어 안내 — 첫 방문만, 수동 선택(localStorage)이 이긴다.
+      (function () {
+        try {
+          if (localStorage.getItem("lang")) return;
+          if ((navigator.language || "").toLowerCase().indexOf("ko") === 0) {
+            location.replace("/message/ko/");
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <style>
+      :root {
+        color-scheme: light dark;
+        --band: #0088ff;
+        --band: color(display-p3 0.2314 0.5251 0.9678);
+        --ink: #1d1d1f;
+        --ink-soft: #6e6e73;
+        --paper: #ffffff;
+        --link: #1e63c8;
+        --link: color(display-p3 0.1991 0.3827 0.7581);
+        --hairline: rgba(0, 0, 0, 0.12);
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --band: #1e6ef4;
+          --band: color(display-p3 0.2162 0.4251 0.9238);
+          --ink: #f5f5f7;
+          --ink-soft: #98989d;
+          --paper: #1c1c1e;
+          --link: #82b4ff;
+          --link: color(display-p3 0.5513 0.7005 0.9765);
+          --hairline: rgba(255, 255, 255, 0.16);
+        }
+      }
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        font-family:
+          -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+        background: var(--paper);
+        color: var(--ink);
+        font-size: 17px;
+        line-height: 1.7;
+        -webkit-font-smoothing: antialiased;
+      }
+      header {
+        background: var(--band);
+        color: #fff;
+        padding: clamp(2.25rem, 7vw, 3.5rem) clamp(1.25rem, 6vw, 2rem);
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+        position: relative;
+      }
+      .shell {
+        max-width: 41rem;
+        margin: 0 auto;
+      }
+      .lang {
+        position: absolute;
+        top: 1rem;
+        right: clamp(1.25rem, 6vw, 2rem);
+        font-size: 0.875rem;
+      }
+      .lang a {
+        color: #fff;
+        opacity: 0.85;
+        text-decoration: none;
+      }
+      .lang a:hover {
+        opacity: 1;
+        text-decoration: underline;
+      }
+      header h1 {
+        font-size: clamp(1.75rem, 5.5vw, 2.125rem);
+        font-weight: 700;
+        line-height: 1.25;
+        letter-spacing: -0.015em;
+      }
+      header p {
+        margin-top: 0.5rem;
+        font-size: 1.0625rem;
+        font-weight: 500;
+        opacity: 0.94;
+      }
+      main {
+        padding: clamp(2rem, 6vw, 3.25rem) clamp(1.25rem, 6vw, 2rem) 0;
+      }
+      section + section {
+        margin-top: clamp(2.5rem, 7vw, 3.5rem);
+      }
+      h2 {
+        font-size: 1.4375rem;
+        font-weight: 700;
+        line-height: 1.35;
+        letter-spacing: -0.01em;
+        margin-bottom: 0.875rem;
+      }
+      h3 {
+        font-size: 1.0625rem;
+        font-weight: 700;
+        margin-bottom: 0.375rem;
+      }
+      .qa + .qa {
+        margin-top: 1.75rem;
+      }
+      p + p {
+        margin-top: 0.875rem;
+      }
+      a {
+        color: var(--link);
+        text-underline-offset: 0.2em;
+      }
+      address {
+        font-style: normal;
+      }
+      .contact {
+        margin-top: 1rem;
+        padding: 1.25rem 1.375rem;
+        border: 1px solid var(--hairline);
+        border-radius: 12px;
+      }
+      .contact strong {
+        display: block;
+        margin-bottom: 0.25rem;
+      }
+      footer {
+        margin-top: clamp(3rem, 8vw, 4.5rem);
+        padding: 1.75rem clamp(1.25rem, 6vw, 2rem) 2.5rem;
+        border-top: 1px solid var(--hairline);
+        color: var(--ink-soft);
+        font-size: 0.9375rem;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <nav class="lang">
+        <a
+          href="/message/ko/"
+          hreflang="ko"
+          lang="ko"
+          onclick="
+            try {
+              localStorage.setItem('lang', 'ko');
+            } catch (e) {}
+          "
+          >한국어</a
+        >
+      </nav>
+      <div class="shell">
+        <h1>Message — Compliant Bulk Texting</h1>
+        <p>An SMS compliance helper for small businesses · Support</p>
+      </div>
+    </header>
+
+    <main>
+      <div class="shell">
+        <section>
+          <h2>What is this app?</h2>
+          <p>
+            A compliance helper for small businesses that send text messages to
+            their customers. Enter your business name and a free opt-out contact
+            once, and every time you send a promotional text the app
+            automatically appends the disclosures the law requires, holds
+            messages during prohibited hours, and screens out people who have
+            opted out — all before anything is sent. Available on iOS and macOS.
+          </p>
+        </section>
+
+        <section>
+          <h2>Frequently asked questions</h2>
+
+          <div class="qa">
+            <h3>Does it send texts on my behalf?</h3>
+            <p>
+              No. This app is not a texting service. There is no server and no
+              sending on your behalf. When you tap send, the system message
+              screen opens for one recipient at a time, and it is always you who
+              presses the send button. Texts go out from your own number on your
+              own plan, and replies come back to your regular messages app.
+            </p>
+          </div>
+
+          <div class="qa">
+            <h3>Where is my customer list stored?</h3>
+            <p>
+              Everything stays on your device. No server upload, no tracking, no
+              ads, no sign-up. See the
+              <a href="/message/privacy/">privacy policy</a> for details.
+            </p>
+          </div>
+
+          <div class="qa">
+            <h3>How does ad labeling work?</h3>
+            <p>
+              When you mark a campaign as promotional, the app automatically
+              appends the sender identification and free opt-out method required
+              by law — for example, the "(광고)" label, business name, and
+              opt-out number mandated by Korea's Network Act (Article 50). You
+              see the final text exactly as it will arrive before you send it.
+            </p>
+          </div>
+
+          <div class="qa">
+            <h3>Why are sends held at night?</h3>
+            <p>
+              Promotional texts are automatically held during legally prohibited
+              hours — 9 PM to 8 AM in Korea, and for U.S. numbers the federal
+              and state quiet-hour rules (generally 8 AM to 9 PM), measured in
+              each recipient's local time. When numbers from several regions are
+              mixed in one campaign, each recipient is judged by their own
+              clock.
+            </p>
+          </div>
+
+          <div class="qa">
+            <h3>How do I manage opt-outs?</h3>
+            <p>
+              When someone replies "stop" or tells you by phone that they no
+              longer want messages, add them to the opt-out list. They are
+              automatically excluded from new campaigns and re-checked during
+              sending. The app records when and how each person opted out and
+              which sends they were screened from, and the list can be exported
+              to CSV for your records.
+            </p>
+          </div>
+        </section>
+
+        <section>
+          <h2>Contact</h2>
+          <p>
+            Questions, bug reports, suggestions — send anything. I reply as soon
+            as I can.
+          </p>
+          <address class="contact">
+            <strong>Email</strong>
+            <a href="mailto:suhyun.ji+message@suhyunji.com"
+              >suhyun.ji+message@suhyunji.com</a
+            >
+          </address>
+        </section>
+      </div>
+    </main>
+
+    <footer>
+      <div class="shell">
+        <p>© 2026 Suhyun Ji · <a href="/message/privacy/">Privacy Policy</a></p>
+      </div>
+    </footer>
+  </body>
+</html>

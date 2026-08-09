@@ -1,6 +1,6 @@
 <!doctype html>
 <!--
-  Message — 개인정보 처리방침 (suhyunji.com/keryx/privacy)
+  Message — 개인정보 처리방침 (suhyunji.com/message/ko/privacy)
   정본은 리포지토리 docs/PRIVACY.md — 이 페이지는 그 원문의 무손실 이관이다.
   미감의 위촉은 지원 페이지(../index.html)와 한 몸: 치홀트·달항아리·Unigrid.
 -->
@@ -13,6 +13,9 @@
       content="Message(단체문자 준법 발송) 앱의 개인정보 처리방침 — 개발자는 어떠한 개인정보도 수집하지 않습니다."
     />
     <title>Message 개인정보 처리방침</title>
+    <link rel="alternate" hreflang="en" href="https://suhyunji.com/message/privacy/" />
+    <link rel="alternate" hreflang="ko" href="https://suhyunji.com/message/ko/privacy/" />
+    <link rel="alternate" hreflang="x-default" href="https://suhyunji.com/message/privacy/" />
     <link
       rel="icon"
       href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20100%20100'%3E%3Crect%20width='100'%20height='100'%20rx='22'%20fill='%230088ff'/%3E%3Cpath%20d='M50%2027c-14.9%200-27%209.9-27%2022.1%200%207.1%204.1%2013.4%2010.4%2017.4-.5%203.5-2.3%206.7-5.3%209.3%204.7-.5%209-2.2%2012.4-4.8%203%20.8%206.2%201.2%209.5%201.2%2014.9%200%2027-9.9%2027-22.1S64.9%2027%2050%2027z'%20fill='%23fff'/%3E%3C/svg%3E"
@@ -63,10 +66,26 @@
         padding: clamp(2.25rem, 7vw, 3.5rem) clamp(1.25rem, 6vw, 2rem);
         -webkit-print-color-adjust: exact;
         print-color-adjust: exact;
+        position: relative;
       }
       .shell {
         max-width: 41rem;
         margin: 0 auto;
+      }
+      .lang {
+        position: absolute;
+        top: 1rem;
+        right: clamp(1.25rem, 6vw, 2rem);
+        font-size: 0.875rem;
+      }
+      .lang a {
+        color: #fff;
+        opacity: 0.85;
+        text-decoration: none;
+      }
+      .lang a:hover {
+        opacity: 1;
+        text-decoration: underline;
       }
       header h1 {
         font-size: clamp(1.75rem, 5.5vw, 2.125rem);
@@ -124,6 +143,15 @@
   </head>
   <body>
     <header>
+      <nav class="lang">
+        <a
+          href="/message/privacy/"
+          hreflang="en"
+          lang="en"
+          onclick="try{localStorage.setItem('lang','en')}catch(e){}"
+          >English</a
+        >
+      </nav>
       <div class="shell">
         <h1>Message 개인정보 처리방침</h1>
         <p>시행일: 2026년 8월 9일</p>
@@ -254,8 +282,8 @@
             <p>
               개발자: 지수현<br />
               이메일:
-              <a href="mailto:suhyun.ji+keryx@suhyunji.com"
-                >suhyun.ji+keryx@suhyunji.com</a
+              <a href="mailto:suhyun.ji+message@suhyunji.com"
+                >suhyun.ji+message@suhyunji.com</a
               >
             </p>
           </address>
@@ -274,7 +302,7 @@
 
     <footer>
       <div class="shell">
-        <p>© 2026 지수현 · <a href="/keryx/">지원 페이지</a></p>
+        <p>© 2026 지수현 · <a href="/message/ko/">지원 페이지</a></p>
       </div>
     </footer>
   </body>

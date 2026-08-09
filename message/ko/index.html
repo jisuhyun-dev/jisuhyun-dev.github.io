@@ -1,6 +1,6 @@
 <!doctype html>
 <!--
-  Message — 지원 페이지 (suhyunji.com/keryx)
+  Message — 지원 페이지 (suhyunji.com/message/ko)
   미감의 위촉(ἀνάθεσις): 얀 치홀트 Penguin Composition Rules(본문 폭·위계는
   무게와 간격으로·장식 0) · 한국 달항아리(비움이 충만 — 흰 종이·먹·여백) ·
   Vignelli NPS Unigrid(상단 밴드 하나가 정체성을 지고 나머지는 명료).
@@ -16,6 +16,9 @@
       content="Message — 단체문자 준법 발송. 소상공인을 위한 문자 준법 도우미의 지원 페이지입니다."
     />
     <title>Message — 단체문자 준법 발송 · 지원</title>
+    <link rel="alternate" hreflang="en" href="https://suhyunji.com/message/" />
+    <link rel="alternate" hreflang="ko" href="https://suhyunji.com/message/ko/" />
+    <link rel="alternate" hreflang="x-default" href="https://suhyunji.com/message/" />
     <link
       rel="icon"
       href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20100%20100'%3E%3Crect%20width='100'%20height='100'%20rx='22'%20fill='%230088ff'/%3E%3Cpath%20d='M50%2027c-14.9%200-27%209.9-27%2022.1%200%207.1%204.1%2013.4%2010.4%2017.4-.5%203.5-2.3%206.7-5.3%209.3%204.7-.5%209-2.2%2012.4-4.8%203%20.8%206.2%201.2%209.5%201.2%2014.9%200%2027-9.9%2027-22.1S64.9%2027%2050%2027z'%20fill='%23fff'/%3E%3C/svg%3E"
@@ -66,10 +69,26 @@
         padding: clamp(2.25rem, 7vw, 3.5rem) clamp(1.25rem, 6vw, 2rem);
         -webkit-print-color-adjust: exact;
         print-color-adjust: exact;
+        position: relative;
       }
       .shell {
         max-width: 41rem;
         margin: 0 auto;
+      }
+      .lang {
+        position: absolute;
+        top: 1rem;
+        right: clamp(1.25rem, 6vw, 2rem);
+        font-size: 0.875rem;
+      }
+      .lang a {
+        color: #fff;
+        opacity: 0.85;
+        text-decoration: none;
+      }
+      .lang a:hover {
+        opacity: 1;
+        text-decoration: underline;
       }
       header h1 {
         font-size: clamp(1.75rem, 5.5vw, 2.125rem);
@@ -135,6 +154,15 @@
   </head>
   <body>
     <header>
+      <nav class="lang">
+        <a
+          href="/message/"
+          hreflang="en"
+          lang="en"
+          onclick="try{localStorage.setItem('lang','en')}catch(e){}"
+          >English</a
+        >
+      </nav>
       <div class="shell">
         <h1>Message — 단체문자 준법 발송</h1>
         <p>소상공인을 위한 문자 준법 도우미 · 지원</p>
@@ -172,7 +200,7 @@
             <p>
               전부 내 기기 안에만 저장됩니다. 서버 전송 없음, 추적 없음, 광고
               없음, 회원가입 없음. 자세한 내용은
-              <a href="/keryx/privacy">개인정보 처리방침</a>에 있습니다.
+              <a href="/message/ko/privacy/">개인정보 처리방침</a>에 있습니다.
             </p>
           </div>
 
@@ -214,8 +242,8 @@
           </p>
           <address class="contact">
             <strong>이메일</strong>
-            <a href="mailto:suhyun.ji+keryx@suhyunji.com"
-              >suhyun.ji+keryx@suhyunji.com</a
+            <a href="mailto:suhyun.ji+message@suhyunji.com"
+              >suhyun.ji+message@suhyunji.com</a
             >
           </address>
         </section>
@@ -224,7 +252,7 @@
 
     <footer>
       <div class="shell">
-        <p>© 2026 지수현 · <a href="/keryx/privacy">개인정보 처리방침</a></p>
+        <p>© 2026 지수현 · <a href="/message/ko/privacy/">개인정보 처리방침</a></p>
       </div>
     </footer>
   </body>
